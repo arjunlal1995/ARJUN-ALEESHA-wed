@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wedding Invitation//Arjun and Aleesha//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:arjun-aleesha-wedding-20270131@example.invalid
+DTSTAMP:20261223T130000Z
+DTSTART;TZID=Asia/Kolkata:20270131T100000
+DTEND;TZID=Asia/Kolkata:20270131T110000
+SUMMARY:Wedding Muhurtham - Arjun & Aleesha
+LOCATION:SN Auditorium, Ayyappankavu
+DESCRIPTION:Wedding of Arjun Rajkamal and Aleesha Joshny. https://maps.app.goo.gl/rvhUjkuyfueCZP2bA
+END:VEVENT
+BEGIN:VEVENT
+UID:arjun-aleesha-reception-20270201@example.invalid
+DTSTAMP:20261223T130000Z
+DTSTART;TZID=Asia/Kolkata:20270201T180000
+SUMMARY:Wedding Reception - Arjun & Aleesha
+LOCATION:Rita's Silent Waters, Near Sree Krishna Temple Road, Padanakari, Kumbalangi
+END:VEVENT
+END:VCALENDAR
